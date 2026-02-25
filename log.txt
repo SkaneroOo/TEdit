@@ -1,0 +1,89 @@
+Received event: Escape
+TeditMode::Normal -> TeditMode::Command
+Received event: Char('.')
+Written to command: .
+Received event: Char('l')
+Written to command: l
+Received event: Char('o')
+Written to command: o
+Received event: Char('g')
+Written to command: g
+Received event: Char('.')
+Written to command: .
+Received event: Char('t')
+Written to command: t
+Received event: Char('x')
+Written to command: x
+Received event: Char('t')
+Written to command: t
+Received event: Backspace
+Received event: Backspace
+Received event: Backspace
+Received event: Backspace
+Received event: Backspace
+Received event: Backspace
+Received event: Backspace
+Received event: Backspace
+Received event: Char('l')
+Written to command: l
+Received event: Char('o')
+Written to command: o
+Received event: Char('g')
+Written to command: g
+Received event: Char('.')
+Written to command: .
+Received event: Char('t')
+Written to command: t
+Received event: Char('x')
+Written to command: x
+Received event: Char('t')
+Written to command: t
+Received event: Enter
+Openning file: log.txt
+Received event: Escape
+TeditMode::Normal -> TeditMode::Command
+Received event: Char('C')
+Written to command: C
+Received event: Char('a')
+Written to command: a
+Received event: Char('r')
+Written to command: r
+Received event: Char('g')
+Written to command: g
+Received event: Char('o')
+Written to command: o
+Received event: Char('.')
+Written to command: .
+Received event: Char('t')
+Written to command: t
+Received event: Char('o')
+Written to command: o
+Received event: Char('m')
+Written to command: m
+Received event: Char('l')
+Written to command: l
+Received event: Enter
+Openning file: Cargo.toml
+Received event: Escape
+TeditMode::Normal -> TeditMode::Command
+Received event: Quit
+
+Written to command: r
+Received event: Char('g')
+Written to command: g
+Received event: Char('o')
+Written to command: o
+Received event: Char('.')
+Written to command: .
+Received event: Char('t')
+Written to command: t
+Received event: Char('o')
+Written to command: o
+Received event: Char('m')
+Written to command: m
+Received event: Char('l')
+Written to command: l
+Received event: Enter
+Openning file: Cargo.toml
+Received event: Char('x')
+Received event: Quit
